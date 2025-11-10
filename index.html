@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Previsão do Tempo</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Previsão do Tempo</h1>
+    <form id="weather-form">
+      <label for="city-input">Informe o nome da cidade:</label>
+      <input
+        type="text"
+        id="city-input"
+        name="city"
+        placeholder="Ex: São Paulo"
+        required
+      />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <section id="weather-result" class="hidden">
+      <h2>Clima Atual</h2>
+      <p id="temperature"></p>
+      <p id="windspeed"></p>
+      <p id="winddirection"></p>
+      <p id="weathercode"></p>
+      <p id="weather-time"></p>
+    </section>
+
+    <section id="error-message" class="hidden">
+      <p>Cidade não encontrada. Tente novamente.</p>
+    </section>
+  </main>
+
+  <script src="./assets/JS/script.js"></script>
+</body>
+</html>
