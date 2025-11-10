@@ -1,3 +1,90 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Corpo da página */
+body {
+  transition: background-color 0.5s ease, color 0.5s ease;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modo claro (dia) */
+body.day {
+  background-color: #e0f7fa;
+  color: #333;
+}
+
+/* Modo escuro (noite) */
+body.night {
+  background-color: #263238;
+  color: #fff;
+}
+
+/* Container principal */
+.container {
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Formulário */
+form {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 70%;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #0288d1;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0277bd;
+}
+
+/* Resultado do clima */
+#weather-result p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* Ícones de clima */
+.wi {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+/* Mensagem de erro */
+#error-message {
+  color: #ff5252;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Ocultar elementos */
 .hidden {
   display: none;
 }
